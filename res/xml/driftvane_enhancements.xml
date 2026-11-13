@@ -129,7 +129,7 @@
             android:key="bitdroid_glance_dark"
             android:title="@string/bitdroid_glance_dark_title"
             android:summary="@string/bitdroid_glance_dark_summary"
-            android:defaultValue="false" />
+            android:defaultValue="true" />
 
         <lineageos.preference.SecureSettingSwitchPreference
             android:key="bitdroid_charge_wave"
