@@ -43,10 +43,13 @@ public class LineageVersionDetailPreferenceController extends BasePreferenceCont
     private static final int ACTIVITY_TRIGGER_COUNT = 3;
 
     private static final String KEY_LINEAGE_VERSION_PROP = "ro.lineage.version";
+    // DriftVaneOS: show our own version, fall back to LineageOS's if it's missing
+    private static final String KEY_DRIFTVANE_VERSION_PROP = "ro.driftvane.version";
 
-    private static final String PLATLOGO_PACKAGE_NAME = "org.lineageos.lineageparts";
+    // DriftVaneOS: our own easter egg instead of LineageOS's
+    private static final String PLATLOGO_PACKAGE_NAME = "com.android.settings";
     private static final String PLATLOGO_ACTIVITY_CLASS =
-            PLATLOGO_PACKAGE_NAME + ".logo.PlatLogoActivity";
+            "com.android.settings.driftvane.DriftVaneEggActivity";
 
     private final UserManager mUserManager;
     private final long[] mHits = new long[ACTIVITY_TRIGGER_COUNT];
@@ -77,8 +80,9 @@ public class LineageVersionDetailPreferenceController extends BasePreferenceCont
 
     @Override
     public CharSequence getSummary() {
-        return SystemProperties.get(KEY_LINEAGE_VERSION_PROP,
-                mContext.getString(R.string.unknown));
+        return SystemProperties.get(KEY_DRIFTVANE_VERSION_PROP,
+                SystemProperties.get(KEY_LINEAGE_VERSION_PROP,
+                        mContext.getString(R.string.unknown)));
     }
 
     @Override

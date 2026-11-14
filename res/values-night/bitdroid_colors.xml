@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bitdroid_search_stroke">#FFB9A6FF</color>
+    <color name="bitdroid_search_fill">#1AEADDFF</color>
+</resources>

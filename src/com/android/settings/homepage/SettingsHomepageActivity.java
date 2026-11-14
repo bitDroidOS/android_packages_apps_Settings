@@ -259,6 +259,7 @@ public class SettingsHomepageActivity extends FragmentActivity implements
 
         initHomepageContainer();
         updateHomepageBackground();
+        bitInitHero();
         mLoadedListeners = new ArraySet<>();
 
         initSearchBarView();
@@ -781,6 +782,40 @@ public class SettingsHomepageActivity extends FragmentActivity implements
                 mIsSplitUpdatedUI = true;
                 mActivity.updateHomepageUI();
             }
+        }
+    }
+
+    /** bitDroid: the Glow hero card on top of the home page. */
+    private void bitInitHero() {
+        final View hero = findViewById(R.id.bitdroid_hero);
+        if (hero == null) return;
+        final android.widget.TextView sub = findViewById(R.id.bitdroid_hero_sub);
+        if (sub != null) sub.setText(android.os.Build.MODEL + "  \u00B7  Enhancements & more");
+        final android.widget.TextView chip = findViewById(R.id.bitdroid_hero_chip);
+        if (chip != null) {
+            final String v = android.os.SystemProperties.get("ro.driftvane.version", "");
+            if (v.isEmpty()) chip.setVisibility(View.GONE);
+            else chip.setText(v.startsWith("v") ? v : "v" + v);
+        }
+        hero.setOnClickListener(x -> new com.android.settings.core.SubSettingLauncher(this)
+                .setDestination(com.android.settings.driftvane.DriftVaneEnhancements.class.getName())
+                .setSourceMetricsCategory(SettingsEnums.SETTINGS_HOMEPAGE)
+                .launch());
+        // springs in on open
+        final float d = getResources().getDisplayMetrics().density;
+        hero.setAlpha(0f);
+        hero.setTranslationY(36 * d);
+        hero.setScaleX(0.94f);
+        hero.setScaleY(0.94f);
+        hero.animate().alpha(1f).translationY(0f).scaleX(1f).scaleY(1f)
+                .setStartDelay(60).setDuration(520)
+                .setInterpolator(new android.view.animation.OvershootInterpolator(1.1f))
+                .start();
+        final View logo = findViewById(R.id.bitdroid_hero_logo);
+        if (logo != null) {
+            logo.setRotation(-90f);
+            logo.animate().rotation(0f).setStartDelay(200).setDuration(700)
+                    .setInterpolator(new android.view.animation.OvershootInterpolator(2f)).start();
         }
     }
 }

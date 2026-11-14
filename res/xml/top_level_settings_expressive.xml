@@ -20,6 +20,19 @@
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:key="top_level_settings">
 
+    <!-- DriftVaneOS: Enhancements first -->
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:order="-150"
+        android:key="top_level_driftvane_category">
+        <com.android.settings.widget.HomepagePreference
+            android:fragment="com.android.settings.driftvane.DriftVaneEnhancements"
+            android:icon="@drawable/ic_homepage_driftvane"
+            android:key="top_level_driftvane"
+            android:order="-10"
+            android:title="@string/driftvane_enhancements_title"
+            android:summary="@string/driftvane_enhancements_summary" />
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
     <com.android.settingslib.widget.UntitledPreferenceCategory
         android:order="-130"
         android:key="top_level_connectivity_category">

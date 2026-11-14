@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: DriftVaneOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="driftvane_enhancements"
+    android:title="@string/driftvane_enhancements_title">
+
+    <!-- DriftVaneOS: restart SystemUI (very top) -->
+    <com.android.settings.driftvane.DriftRestartSystemUiPreference
+        android:key="driftvane_restart_systemui"
+        android:title="@string/driftvane_restart_systemui_title"
+        android:summary="@string/driftvane_restart_systemui_summary"
+        android:icon="@drawable/ic_driftvane_restart" />
+
+    <!-- DriftVaneOS: lock screen -->
+    <!-- bitDroid: Bloom status bar -->
+    <PreferenceCategory
+        android:key="bitdroid_sb_category"
+        android:title="@string/bitdroid_sb_category">
+
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_sb_style"
+            android:title="@string/bitdroid_sb_style_title"
+            android:summary="%s"
+            android:entries="@array/bitdroid_sb_style_entries"
+            android:entryValues="@array/bitdroid_sb_style_values"
+            android:defaultValue="1" />
+
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_sb_color"
+            android:title="@string/bitdroid_sb_color_title"
+            android:summary="%s"
+            android:entries="@array/bitdroid_sb_color_entries"
+            android:entryValues="@array/bitdroid_sb_color_values"
+            android:defaultValue="0" />
+
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_sb_shape"
+            android:title="@string/bitdroid_sb_shape_title"
+            android:summary="%s"
+            android:entries="@array/bitdroid_sb_shape_entries"
+            android:entryValues="@array/bitdroid_sb_shape_values"
+            android:defaultValue="0" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bitdroid_sb_mood"
+            android:title="@string/bitdroid_sb_mood_title"
+            android:summary="@string/bitdroid_sb_mood_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="category_key_driftvane_lockscreen"
+        android:title="@string/driftvane_lockscreen_category">
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="driftvane_lockscreen_glance"
+            android:title="@string/driftvane_glance_title"
+            android:summary="@string/driftvane_glance_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="bitdroid_glance_bar"
+            android:title="@string/bitdroid_glance_bar_title"
+            android:summary="@string/bitdroid_glance_bar_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="bitdroid_glance_dark"
+            android:title="@string/bitdroid_glance_dark_title"
+            android:summary="@string/bitdroid_glance_dark_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="bitdroid_charge_wave"
+            android:title="@string/bitdroid_charge_wave_title"
+            android:summary="@string/bitdroid_charge_wave_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <!-- DriftVaneOS: Quick Settings -->
+    <PreferenceCategory
+        android:key="category_key_driftvane_qs"
+        android:title="@string/driftvane_qs_category">
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="driftvane_qs_hub"
+            android:title="@string/driftvane_qs_hub_title"
+            android:summary="@string/driftvane_qs_hub_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="driftvane_qs_classic"
+            android:title="@string/driftvane_qs_classic_title"
+            android:summary="@string/driftvane_qs_classic_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <!-- DriftVaneOS: status bar icon styles (packs from crDroid android_vendor_themes) -->
+    <PreferenceCategory
+        android:key="category_key_driftvane_icons"
+        android:title="@string/driftvane_icons_category">
+
+        <com.android.settings.driftvane.DriftOverlayListPreference
+            android:key="android.theme.customization.signal_icon"
+            android:title="@string/driftvane_signal_icons_title"
+            android:dialogTitle="@string/driftvane_signal_icons_title" />
+
+        <com.android.settings.driftvane.DriftOverlayListPreference
+            android:key="android.theme.customization.wifi_icon"
+            android:title="@string/driftvane_wifi_icons_title"
+            android:dialogTitle="@string/driftvane_wifi_icons_title" />
+
+        <com.android.settings.driftvane.DriftOverlayListPreference
+            android:key="android.theme.customization.battery_style"
+            android:title="@string/driftvane_battery_style_title"
+            android:dialogTitle="@string/driftvane_battery_style_title" />
+    </PreferenceCategory>
+
+    <!-- DriftVaneOS: dynamic bar (ported from crDroid) -->
+    <PreferenceCategory
+        android:key="category_key_driftvane"
+        android:title="@string/driftvane_dynamic_bar_title">
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_enabled"
+            android:title="@string/driftvane_dynamic_bar_title"
+            android:summary="@string/driftvane_dynamic_bar_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_keyguard_enabled"
+            android:title="@string/driftvane_dynamic_bar_keyguard_title"
+            android:summary="@string/driftvane_dynamic_bar_keyguard_summary"
+            android:dependency="ax_dynamic_bar_enabled"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <!-- DriftVaneOS: volume panel style (designs from RisingOS) -->
+    <PreferenceCategory
+        android:key="category_key_driftvane_volume"
+        android:title="@string/driftvane_volume_category">
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="driftvane_axion_volume"
+            android:title="@string/driftvane_axion_volume_title"
+            android:summary="@string/driftvane_axion_volume_summary"
+            android:disableDependentsState="true"
+            android:defaultValue="true" />
+
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:dependency="driftvane_axion_volume"
+            android:key="custom_volume_styles"
+            android:title="@string/driftvane_volume_style_title"
+            android:entries="@array/driftvane_volume_style_entries"
+            android:entryValues="@array/driftvane_volume_style_values"
+            android:defaultValue="5" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:dependency="driftvane_axion_volume"
+            android:key="driftvane_volume_panel_top"
+            android:title="@string/driftvane_volume_top_title"
+            android:summary="@string/driftvane_volume_top_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <!-- DriftVaneOS: choose what the dynamic bar shows -->
+    <PreferenceCategory
+        android:key="category_key_driftvane_dynamic_bar_events"
+        android:title="@string/driftvane_dynamic_bar_events_title"
+        android:dependency="ax_dynamic_bar_enabled">
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_media"
+            android:title="@string/driftvane_dbe_media_title"
+            android:summary="@string/driftvane_dbe_media_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_call"
+            android:title="@string/driftvane_dbe_call_title"
+            android:summary="@string/driftvane_dbe_call_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_promoted_ongoing"
+            android:title="@string/driftvane_dbe_promoted_ongoing_title"
+            android:summary="@string/driftvane_dbe_promoted_ongoing_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_timer"
+            android:title="@string/driftvane_dbe_timer_title"
+            android:summary="@string/driftvane_dbe_timer_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_stopwatch"
+            android:title="@string/driftvane_dbe_stopwatch_title"
+            android:summary="@string/driftvane_dbe_stopwatch_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_audio_recording"
+            android:title="@string/driftvane_dbe_audio_recording_title"
+            android:summary="@string/driftvane_dbe_audio_recording_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_aosp_chip"
+            android:title="@string/driftvane_dbe_aosp_chip_title"
+            android:summary="@string/driftvane_dbe_aosp_chip_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_notification"
+            android:title="@string/driftvane_dbe_notification_title"
+            android:summary="@string/driftvane_dbe_notification_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_charging"
+            android:title="@string/driftvane_dbe_charging_title"
+            android:summary="@string/driftvane_dbe_charging_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_bluetooth"
+            android:title="@string/driftvane_dbe_bluetooth_title"
+            android:summary="@string/driftvane_dbe_bluetooth_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_alarm"
+            android:title="@string/driftvane_dbe_alarm_title"
+            android:summary="@string/driftvane_dbe_alarm_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_ringer"
+            android:title="@string/driftvane_dbe_ringer_title"
+            android:summary="@string/driftvane_dbe_ringer_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_torch"
+            android:title="@string/driftvane_dbe_torch_title"
+            android:summary="@string/driftvane_dbe_torch_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_vpn"
+            android:title="@string/driftvane_dbe_vpn_title"
+            android:summary="@string/driftvane_dbe_vpn_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_hotspot"
+            android:title="@string/driftvane_dbe_hotspot_title"
+            android:summary="@string/driftvane_dbe_hotspot_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_clipboard"
+            android:title="@string/driftvane_dbe_clipboard_title"
+            android:summary="@string/driftvane_dbe_clipboard_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_app_switch"
+            android:title="@string/driftvane_dbe_app_switch_title"
+            android:summary="@string/driftvane_dbe_app_switch_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_biometric_unlock"
+            android:title="@string/driftvane_dbe_biometric_unlock_title"
+            android:summary="@string/driftvane_dbe_biometric_unlock_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_event_sports"
+            android:title="@string/driftvane_dbe_sports_title"
+            android:summary="@string/driftvane_dbe_sports_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <!-- Look and feel -->
+    <PreferenceCategory
+        android:key="category_key_driftvane_look"
+        android:title="@string/driftvane_look_category">
+
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="driftvane_fp_icon"
+            android:title="@string/driftvane_fp_icon_title"
+            android:entries="@array/driftvane_fp_icon_entries"
+            android:entryValues="@array/driftvane_fp_icon_values"
+            android:defaultValue="0" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="driftvane_statusbar_logo"
+            android:title="@string/driftvane_statusbar_logo_title"
+            android:summary="@string/driftvane_statusbar_logo_summary"
+            android:defaultValue="false" />
+
+        <Preference
+            android:key="driftvane_wallpapers"
+            android:title="@string/driftvane_wallpapers_title"
+            android:summary="@string/driftvane_wallpapers_summary">
+            <intent android:action="android.intent.action.SET_WALLPAPER" />
+        </Preference>
+    </PreferenceCategory>
+
+    <!-- About -->
+    <PreferenceCategory
+        android:key="category_key_driftvane_about"
+        android:title="@string/driftvane_about_category">
+
+        <Preference
+            android:key="bitdroid_tg_community"
+            android:title="Community"
+            android:summary="t.me/bitDroidCommunity">
+            <intent android:action="android.intent.action.VIEW"
+                android:data="https://t.me/bitDroidCommunity" />
+        </Preference>
+
+        <Preference
+            android:key="bitdroid_tg_news"
+            android:title="Announcements"
+            android:summary="t.me/bitDroidNews">
+            <intent android:action="android.intent.action.VIEW"
+                android:data="https://t.me/bitDroidNews" />
+        </Preference>
+
+        <Preference
+            android:key="driftvane_credits"
+            android:selectable="false"
+            android:title="@string/driftvane_credits_title"
+            android:summary="@string/driftvane_credits_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>
