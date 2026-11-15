@@ -156,4 +156,30 @@
     <string name="bitdroid_sb_mood_summary">A little cookie that shows your battery: it loses scallops as the battery drops, spins while charging and wobbles when low</string>
     <string name="bitdroid_sb_battery_title">Bloom battery</string>
     <string name="bitdroid_sb_battery_summary">bitDroid\'s own battery icon: a soft pill that fills up, with the percentage inside</string>
+    <string name="bitdroid_clock_category">Lock screen clock</string>
+    <string name="bitdroid_clock_shape_title">Shape behind the clock</string>
+    <string name="bitdroid_clock_speed_title">Spin speed</string>
+    <string name="bitdroid_clock_color_title">Shape color</string>
+    <string-array name="bitdroid_clock_shape_entries">
+        <item>Cookie</item>
+        <item>Clover</item>
+        <item>Flower</item>
+        <item>Sunburst</item>
+        <item>None</item>
+    </string-array>
+    <string-array name="bitdroid_clock_shape_values" translatable="false"><item>0</item><item>1</item><item>2</item><item>3</item><item>4</item></string-array>
+    <string-array name="bitdroid_clock_speed_entries">
+        <item>Slow</item>
+        <item>Normal</item>
+        <item>Fast (spins backwards)</item>
+        <item>Still</item>
+    </string-array>
+    <string-array name="bitdroid_clock_speed_values" translatable="false"><item>0</item><item>1</item><item>2</item><item>3</item></string-array>
+    <string-array name="bitdroid_clock_color_entries">
+        <item>Main color</item>
+        <item>Second color</item>
+        <item>Accent color</item>
+        <item>Dark</item>
+    </string-array>
+    <string-array name="bitdroid_clock_color_values" translatable="false"><item>0</item><item>1</item><item>2</item><item>3</item></string-array>
 </resources>

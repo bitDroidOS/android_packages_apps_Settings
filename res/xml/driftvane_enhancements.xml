@@ -16,6 +16,33 @@
         android:icon="@drawable/ic_driftvane_restart" />
 
     <!-- DriftVaneOS: lock screen -->
+    <!-- bitDroid: lock screen clock cookie -->
+    <PreferenceCategory
+        android:key="bitdroid_clock_category"
+        android:title="@string/bitdroid_clock_category">
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_clock_shape"
+            android:title="@string/bitdroid_clock_shape_title"
+            android:summary="%s"
+            android:entries="@array/bitdroid_clock_shape_entries"
+            android:entryValues="@array/bitdroid_clock_shape_values"
+            android:defaultValue="0" />
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_clock_speed"
+            android:title="@string/bitdroid_clock_speed_title"
+            android:summary="%s"
+            android:entries="@array/bitdroid_clock_speed_entries"
+            android:entryValues="@array/bitdroid_clock_speed_values"
+            android:defaultValue="1" />
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_clock_color"
+            android:title="@string/bitdroid_clock_color_title"
+            android:summary="%s"
+            android:entries="@array/bitdroid_clock_color_entries"
+            android:entryValues="@array/bitdroid_clock_color_values"
+            android:defaultValue="0" />
+    </PreferenceCategory>
+
     <!-- bitDroid: Bloom status bar -->
     <PreferenceCategory
         android:key="bitdroid_sb_category"
