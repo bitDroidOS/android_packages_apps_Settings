@@ -185,4 +185,10 @@
     <string name="bitdroid_feel_category">Feel</string>
     <string name="bitdroid_bloom_haptics_title">Bloom haptics</string>
     <string name="bitdroid_bloom_haptics_summary">Soft, bubbly vibrations: a little bloom when you unlock, a rise when you plug in, a heartbeat at 100%, and a pop when you tap tiles and buttons</string>
+    <string name="bitdroid_island_title">Bloom Island</string>
+    <string name="bitdroid_island_summary">A black island around the camera that shows your music, calls, timers, navigation and charging, and morphs between them. Replaces the glance pill</string>
+    <string name="bitdroid_edge_bloom_title">Edge Bloom</string>
+    <string name="bitdroid_edge_bloom_summary">The screen edges glow in the app\'s color when a new notification arrives</string>
+    <string name="bitdroid_art_takeover_title">Album art takeover</string>
+    <string name="bitdroid_art_takeover_summary">While music plays, the lock screen becomes the song\'s album art, blurred and slowly drifting</string>
 </resources>
