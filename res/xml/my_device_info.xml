@@ -21,6 +21,11 @@
     android:key="my_device_info_pref_screen"
     android:title="@string/about_settings">
 
+    <!-- bitDroid: the Bloom header card -->
+    <com.android.settings.driftvane.BitdroidAboutHeaderPreference
+        android:key="bitdroid_about_header"
+        android:order="-100" />
+
     <com.android.settingslib.widget.LayoutPreference
         android:key="my_device_info_header"
         android:layout="@layout/settings_entity_header"
