@@ -16,6 +16,18 @@
         android:icon="@drawable/ic_driftvane_restart" />
 
     <!-- DriftVaneOS: lock screen -->
+    <!-- bitDroid: feel -->
+    <PreferenceCategory
+        android:key="bitdroid_feel_category"
+        android:title="@string/bitdroid_feel_category">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bitdroid_bloom_haptics"
+            android:title="@string/bitdroid_bloom_haptics_title"
+            android:summary="@string/bitdroid_bloom_haptics_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
     <!-- bitDroid: lock screen clock cookie -->
     <PreferenceCategory
         android:key="bitdroid_clock_category"

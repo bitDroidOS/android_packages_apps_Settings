@@ -182,4 +182,7 @@
         <item>Dark</item>
     </string-array>
     <string-array name="bitdroid_clock_color_values" translatable="false"><item>0</item><item>1</item><item>2</item><item>3</item></string-array>
+    <string name="bitdroid_feel_category">Feel</string>
+    <string name="bitdroid_bloom_haptics_title">Bloom haptics</string>
+    <string name="bitdroid_bloom_haptics_summary">Soft, bubbly vibrations: a little bloom when you unlock, a rise when you plug in, a heartbeat at 100%, and a pop when you tap tiles and buttons</string>
 </resources>
