@@ -43,7 +43,7 @@
             android:key="bitdroid_art_takeover"
             android:title="@string/bitdroid_art_takeover_title"
             android:summary="@string/bitdroid_art_takeover_summary"
-            android:defaultValue="true" />
+            android:defaultValue="false" />
     </PreferenceCategory>
 
     <!-- bitDroid: lock screen clock cookie -->
@@ -84,7 +84,7 @@
             android:summary="%s"
             android:entries="@array/bitdroid_sb_style_entries"
             android:entryValues="@array/bitdroid_sb_style_values"
-            android:defaultValue="1" />
+            android:defaultValue="0" />
 
         <com.android.settings.driftvane.SystemSettingListPreference
             android:key="bitdroid_sb_color"
