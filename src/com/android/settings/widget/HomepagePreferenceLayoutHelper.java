@@ -121,6 +121,13 @@ public class HomepagePreferenceLayoutHelper {
         setTextPaddingStart(mTextPaddingStart);
         setAlert(mAlertValue);
         bitColorIcon(holder);
+        // bitDroid: style bento tiles here (this runs whichever list adapter Settings uses), and
+        // drop the list's rounded-group background once the adapter has set it
+        if (isBitTile(mPreference)) {
+            styleBitTile(holder, mPreference);
+            final View item = holder.itemView;
+            item.post(() -> item.setBackground(null));
+        }
     }
 
     // bitDroid: every top level icon sits in its own colorful squircle, like app icons.

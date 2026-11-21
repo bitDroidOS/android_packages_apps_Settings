@@ -9,10 +9,6 @@
     android:key="driftvane_enhancements"
     android:title="@string/driftvane_enhancements_title">
 
-    <com.android.settings.driftvane.BitFolderGridPreference
-        android:key="bit_folder_grid"
-        android:selectable="false" />
-
         <com.android.settings.driftvane.DriftRestartSystemUiPreference
         android:key="driftvane_restart_systemui"
         android:title="@string/driftvane_restart_systemui_title"

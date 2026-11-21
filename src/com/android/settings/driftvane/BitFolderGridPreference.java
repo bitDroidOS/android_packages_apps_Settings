@@ -92,8 +92,23 @@ public class BitFolderGridPreference extends Preference {
         super.onBindViewHolder(holder);
         LinearLayout root = (LinearLayout) holder.findViewById(R.id.bit_folder_root);
         if (root == null) return;
+        fill(root, getContext());
+    }
+
+    /** The whole grid as one plain view (used as the Enhancements page header). */
+    public static View build(Context ctx) {
+        LinearLayout root = new LinearLayout(ctx);
+        root.setOrientation(LinearLayout.VERTICAL);
+        float d = ctx.getResources().getDisplayMetrics().density;
+        root.setPadding(Math.round(12 * d), Math.round(8 * d), Math.round(12 * d), Math.round(12 * d));
+        root.setLayoutParams(new ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        fill(root, ctx);
+        return root;
+    }
+
+    private static void fill(LinearLayout root, Context ctx) {
         root.removeAllViews();
-        Context ctx = getContext();
         float d = ctx.getResources().getDisplayMetrics().density;
         boolean night = (ctx.getResources().getConfiguration().uiMode
                 & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
@@ -120,7 +135,7 @@ public class BitFolderGridPreference extends Preference {
         }
     }
 
-    private View card(Context ctx, int i, float d, boolean night) {
+    private static View card(Context ctx, int i, float d, boolean night) {
         int[] tone = TONES[i % TONES.length];
         LinearLayout card = new LinearLayout(ctx);
         card.setOrientation(LinearLayout.VERTICAL);

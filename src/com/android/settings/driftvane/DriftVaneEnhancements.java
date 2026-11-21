@@ -18,6 +18,8 @@ public class DriftVaneEnhancements extends SettingsPreferenceFragment {
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         addPreferencesFromResource(R.xml.driftvane_enhancements);
+        // bitDroid: the folder grid sits at the top as a plain view
+        setHeaderView(BitFolderGridPreference.build(getPrefContext()));
     }
 
     @Override
