@@ -369,7 +369,9 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
                 RecyclerView.Adapter<?> a = rv == null ? null : rv.getAdapter();
                 if (a instanceof androidx.preference.PreferenceGroupAdapter) {
                     Preference p = ((androidx.preference.PreferenceGroupAdapter) a).getItem(position);
-                    if (com.android.settings.widget.HomepagePreferenceLayoutHelper.isBitTile(p)) {
+                    if (com.android.settings.widget.HomepagePreferenceLayoutHelper.isBitTile(p)
+                            && !com.android.settings.widget.HomepagePreferenceLayoutHelper
+                                    .isWideBitTile(p)) {
                         return 1;
                     }
                 }

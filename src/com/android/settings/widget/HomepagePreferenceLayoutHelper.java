@@ -51,11 +51,9 @@ public class HomepagePreferenceLayoutHelper {
     public HomepagePreferenceLayoutHelper(Preference preference) {
         mPreference = preference;
         // bitDroid Bloom Settings: the everyday pages are bento tiles, two to a row
-        preference.setLayoutResource(isBitTile(preference)
-                ? R.layout.bitdroid_home_tile
-                : SettingsThemeHelper.isExpressiveTheme(preference.getContext())
-                        ? R.layout.homepage_preference_expressive
-                        : R.layout.homepage_preference);
+        // bitDroid Bloom Settings: every page on the home screen is a bento tile (two to a row;
+        // bitDroid Enhancements spans the whole row), including ones apps add like Google
+        preference.setLayoutResource(R.layout.bitdroid_home_tile);
     }
 
     /** Sets whether the icon should be visible */
@@ -206,7 +204,12 @@ public class HomepagePreferenceLayoutHelper {
             "top_level_storage", "top_level_battery", "top_level_communal");
 
     public static boolean isBitTile(Preference p) {
-        return p != null && p.getKey() != null && BIT_TILES.contains(p.getKey());
+        return p instanceof HomepagePreferenceLayout;
+    }
+
+    /** Tiles that take the whole row. */
+    public static boolean isWideBitTile(Preference p) {
+        return isBitTile(p) && "top_level_driftvane".equals(p.getKey());
     }
 
     // card tones per accent family: { dark theme, light theme }
@@ -262,7 +265,7 @@ public class HomepagePreferenceLayoutHelper {
         bg.getPaint().setAntiAlias(true);
         icon.setBackground(bg);
         float d = icon.getResources().getDisplayMetrics().density;
-        int pad = Math.round((isBitTile(mPreference) ? 11 : 9) * d);
+        int pad = Math.round(11 * d);
         icon.setPadding(pad, pad, pad, pad);
         icon.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
         icon.setImageTintList(android.content.res.ColorStateList.valueOf(ctx.getColor(tone[1])));
