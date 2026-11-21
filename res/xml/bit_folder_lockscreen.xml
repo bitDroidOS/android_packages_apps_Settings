@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid Enhancements folder: bit_folder_lockscreen -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="bit_folder_lockscreen"
+    android:title="@string/bit_folder_lock_title">
+
+    <PreferenceCategory
+        android:key="bit_lock_clock"
+        android:title="@string/bitdroid_clock_category">
+
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_clock_shape"
+            android:title="@string/bitdroid_clock_shape_title"
+            android:summary="%s"
+            android:entries="@array/bitdroid_clock_shape_entries"
+            android:entryValues="@array/bitdroid_clock_shape_values"
+            android:defaultValue="0" />
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_clock_speed"
+            android:title="@string/bitdroid_clock_speed_title"
+            android:summary="%s"
+            android:entries="@array/bitdroid_clock_speed_entries"
+            android:entryValues="@array/bitdroid_clock_speed_values"
+            android:defaultValue="1" />
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_clock_color"
+            android:title="@string/bitdroid_clock_color_title"
+            android:summary="%s"
+            android:entries="@array/bitdroid_clock_color_entries"
+            android:entryValues="@array/bitdroid_clock_color_values"
+            android:defaultValue="0" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="bit_lock_glance"
+        android:title="@string/driftvane_lockscreen_category">
+        
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="driftvane_lockscreen_glance"
+            android:title="@string/driftvane_glance_title"
+            android:summary="@string/driftvane_glance_summary"
+            android:defaultValue="true" />
+
+        
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="bitdroid_glance_bar"
+            android:title="@string/bitdroid_glance_bar_title"
+            android:summary="@string/bitdroid_glance_bar_summary"
+            android:defaultValue="true" />
+
+        
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="bitdroid_glance_dark"
+            android:title="@string/bitdroid_glance_dark_title"
+            android:summary="@string/bitdroid_glance_dark_summary"
+            android:defaultValue="false" />
+
+        
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="driftvane_fp_icon"
+            android:title="@string/driftvane_fp_icon_title"
+            android:entries="@array/driftvane_fp_icon_entries"
+            android:entryValues="@array/driftvane_fp_icon_values"
+            android:defaultValue="0" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid Enhancements folder: bit_folder_about -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="bit_folder_about"
+    android:title="@string/bit_folder_about_title">
+
+    <PreferenceCategory
+        android:key="bit_about"
+        android:title="@string/driftvane_about_category">
+
+
+        <Preference
+            android:key="bitdroid_tg_community"
+            android:title="Community"
+            android:summary="t.me/bitDroidCommunity">
+            <intent android:action="android.intent.action.VIEW"
+                android:data="https://t.me/bitDroidCommunity" />
+        </Preference>
+
+        <Preference
+            android:key="bitdroid_tg_news"
+            android:title="Announcements"
+            android:summary="t.me/bitDroidNews">
+            <intent android:action="android.intent.action.VIEW"
+                android:data="https://t.me/bitDroidNews" />
+        </Preference>
+
+        <Preference
+            android:key="driftvane_credits"
+            android:selectable="false"
+            android:title="@string/driftvane_credits_title"
+            android:summary="@string/driftvane_credits_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

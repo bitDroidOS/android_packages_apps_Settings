@@ -26,7 +26,7 @@
         android:layout_marginTop="14dp"
         android:fontFamily="google-sans"
         android:text="bitDroid"
-        android:textColor="@android:color/system_accent1_900"
+        android:textColor="@color/bit_about_title"
         android:textSize="32sp"
         android:textStyle="bold" />
 
@@ -35,7 +35,7 @@
         android:layout_height="wrap_content"
         android:fontFamily="monospace"
         android:text="made to bloom."
-        android:textColor="@android:color/system_accent1_700"
+        android:textColor="@color/bit_about_tag"
         android:textSize="13sp" />
 
     <TextView
@@ -44,7 +44,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="14dp"
         android:fontFamily="google-sans"
-        android:textColor="@android:color/system_neutral1_900"
+        android:textColor="@color/bit_about_text"
         android:textSize="15sp" />
 
     <TextView
@@ -52,7 +52,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="google-sans"
-        android:textColor="@android:color/system_neutral2_700"
+        android:textColor="@color/bit_about_sub"
         android:textSize="14sp" />
 
     <TextView
@@ -60,7 +60,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="google-sans"
-        android:textColor="@android:color/system_neutral2_700"
+        android:textColor="@color/bit_about_sub"
         android:textSize="14sp" />
 
     <LinearLayout

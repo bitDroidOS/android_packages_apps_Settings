@@ -343,7 +343,40 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
             return mHighlightMixin.onCreateAdapter(this, preferenceScreen, mScrollNeeded);
         }
 
-        return new RoundCornerPreferenceAdapter(preferenceScreen);
+        return new RoundCornerPreferenceAdapter(preferenceScreen) {
+            @Override
+            public void onBindViewHolder(@androidx.annotation.NonNull
+                    androidx.preference.PreferenceViewHolder holder, int position) {
+                super.onBindViewHolder(holder, position);
+                Preference p = getItem(position);
+                if (com.android.settings.widget.HomepagePreferenceLayoutHelper.isBitTile(p)) {
+                    com.android.settings.widget.HomepagePreferenceLayoutHelper.styleBitTile(holder, p);
+                }
+            }
+        };
+    }
+
+    // bitDroid Bloom Settings: a two-column home page. The everyday pages are bento tiles side by
+    // side; headers, Enhancements and the rest stay full width.
+    @Override
+    public RecyclerView.LayoutManager onCreateLayoutManager() {
+        androidx.recyclerview.widget.GridLayoutManager glm =
+                new androidx.recyclerview.widget.GridLayoutManager(getContext(), 2);
+        glm.setSpanSizeLookup(new androidx.recyclerview.widget.GridLayoutManager.SpanSizeLookup() {
+            @Override
+            public int getSpanSize(int position) {
+                RecyclerView rv = getListView();
+                RecyclerView.Adapter<?> a = rv == null ? null : rv.getAdapter();
+                if (a instanceof androidx.preference.PreferenceGroupAdapter) {
+                    Preference p = ((androidx.preference.PreferenceGroupAdapter) a).getItem(position);
+                    if (com.android.settings.widget.HomepagePreferenceLayoutHelper.isBitTile(p)) {
+                        return 1;
+                    }
+                }
+                return 2;
+            }
+        });
+        return glm;
     }
 
     @Override

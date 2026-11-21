@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid Enhancements folder: bit_folder_volume -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="bit_folder_volume"
+    android:title="@string/bit_folder_volume_title">
+
+    <PreferenceCategory
+        android:key="bit_vol"
+        android:title="@string/driftvane_volume_category">
+
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="driftvane_axion_volume"
+            android:title="@string/driftvane_axion_volume_title"
+            android:summary="@string/driftvane_axion_volume_summary"
+            android:disableDependentsState="true"
+            android:defaultValue="true" />
+
+        <com.android.settings.driftvane.SystemSettingListPreference
+            android:dependency="driftvane_axion_volume"
+            android:key="custom_volume_styles"
+            android:title="@string/driftvane_volume_style_title"
+            android:entries="@array/driftvane_volume_style_entries"
+            android:entryValues="@array/driftvane_volume_style_values"
+            android:defaultValue="5" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:dependency="driftvane_axion_volume"
+            android:key="driftvane_volume_panel_top"
+            android:title="@string/driftvane_volume_top_title"
+            android:summary="@string/driftvane_volume_top_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

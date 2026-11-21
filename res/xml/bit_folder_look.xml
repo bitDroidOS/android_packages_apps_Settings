@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid Enhancements folder: bit_folder_look -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="bit_folder_look"
+    android:title="@string/bit_folder_look_title">
+
+    <PreferenceCategory
+        android:key="bit_look"
+        android:title="@string/driftvane_look_category">
+        
+        <Preference
+            android:key="driftvane_wallpapers"
+            android:title="@string/driftvane_wallpapers_title"
+            android:summary="@string/driftvane_wallpapers_summary">
+            <intent android:action="android.intent.action.SET_WALLPAPER" />
+        </Preference>
+
+        <lineageos.preference.LineageSecureSettingSwitchPreference
+            android:key="berry_black_theme"
+            android:title="@string/bit_pure_black_title"
+            android:summary="@string/bit_pure_black_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

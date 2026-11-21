@@ -50,8 +50,10 @@ public class HomepagePreferenceLayoutHelper {
 
     public HomepagePreferenceLayoutHelper(Preference preference) {
         mPreference = preference;
-        preference.setLayoutResource(
-                SettingsThemeHelper.isExpressiveTheme(preference.getContext())
+        // bitDroid Bloom Settings: the everyday pages are bento tiles, two to a row
+        preference.setLayoutResource(isBitTile(preference)
+                ? R.layout.bitdroid_home_tile
+                : SettingsThemeHelper.isExpressiveTheme(preference.getContext())
                         ? R.layout.homepage_preference_expressive
                         : R.layout.homepage_preference);
     }
@@ -188,6 +190,50 @@ public class HomepagePreferenceLayoutHelper {
             { android.R.color.system_accent1_100, android.R.color.system_accent1_900 },
     };
 
+    /** The Settings home pages shown as two-per-row bento tiles. */
+    public static final java.util.Set<String> BIT_TILES = java.util.Set.of(
+            "top_level_network", "top_level_connected_devices",
+            "top_level_apps", "top_level_notifications",
+            "top_level_sound", "top_level_display",
+            "top_level_wallpaper", "top_level_priority_modes",
+            "top_level_storage", "top_level_battery", "top_level_communal");
+
+    public static boolean isBitTile(Preference p) {
+        return p != null && p.getKey() != null && BIT_TILES.contains(p.getKey());
+    }
+
+    // card tones per accent family: { dark theme, light theme }
+    private static final int[][] BLOOM_CARDS = {
+            { android.R.color.system_accent1_800, android.R.color.system_accent1_50 },
+            { android.R.color.system_accent2_800, android.R.color.system_accent2_50 },
+            { android.R.color.system_accent3_800, android.R.color.system_accent3_50 },
+            { android.R.color.system_accent1_800, android.R.color.system_accent1_50 },
+    };
+
+    /** Paints a bento tile's card in its own tone, with a ripple, and drops the list background. */
+    public static void styleBitTile(PreferenceViewHolder holder, Preference pref) {
+        View card = holder.findViewById(R.id.bit_tile_card);
+        if (card == null) return;
+        android.content.Context ctx = card.getContext();
+        String key = pref.getKey() == null ? "" : pref.getKey();
+        int h = Math.abs(key.hashCode());
+        boolean night = (ctx.getResources().getConfiguration().uiMode
+                & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
+                == android.content.res.Configuration.UI_MODE_NIGHT_YES;
+        int color = ctx.getColor(BLOOM_CARDS[(h / 4) % BLOOM_CARDS.length][night ? 0 : 1]);
+        float d = ctx.getResources().getDisplayMetrics().density;
+        android.graphics.drawable.GradientDrawable bg = new android.graphics.drawable.GradientDrawable();
+        bg.setColor(color);
+        bg.setCornerRadius(28 * d);
+        android.graphics.drawable.GradientDrawable mask = new android.graphics.drawable.GradientDrawable();
+        mask.setColor(0xFFFFFFFF);
+        mask.setCornerRadius(28 * d);
+        card.setBackground(new android.graphics.drawable.RippleDrawable(
+                android.content.res.ColorStateList.valueOf(night ? 0x33FFFFFF : 0x22000000), bg, mask));
+        card.setDuplicateParentStateEnabled(true);
+        holder.itemView.setBackground(null);
+    }
+
     private void bitColorIcon(PreferenceViewHolder holder) {
         View v = holder.findViewById(android.R.id.icon);
         if (!(v instanceof android.widget.ImageView) || mPreference.getIcon() == null) return;
@@ -209,7 +255,7 @@ public class HomepagePreferenceLayoutHelper {
         bg.getPaint().setAntiAlias(true);
         icon.setBackground(bg);
         float d = icon.getResources().getDisplayMetrics().density;
-        int pad = Math.round(9 * d);
+        int pad = Math.round((isBitTile(mPreference) ? 11 : 9) * d);
         icon.setPadding(pad, pad, pad, pad);
         icon.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
         icon.setImageTintList(android.content.res.ColorStateList.valueOf(ctx.getColor(tone[1])));
