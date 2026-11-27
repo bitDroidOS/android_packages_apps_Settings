@@ -119,4 +119,29 @@
     <string-array name="bit_sb_traffic_show_units_values" translatable="false">
         <item>0</item><item>1</item><item>2</item>
     </string-array>
+    <string name="bit_folder_spoof_title">Spoofing</string>
+    <string name="bit_folder_spoof_summary">Play Integrity, RCS, Pixel props</string>
+    <string name="bit_spoof_pif_category">Play Integrity</string>
+    <string name="bit_spoof_pif_title">Play Integrity fix</string>
+    <string name="bit_spoof_pif_summary">Show Google Play a certified Pixel, for RCS, Wallet basics and the Play Store</string>
+    <string name="bit_spoof_fp_title">Fingerprint</string>
+    <string name="bit_spoof_apps_category">App spoofing</string>
+    <string name="bit_spoof_photos_title">Google Photos as Pixel XL</string>
+    <string name="bit_spoof_photos_summary">Unlimited original-quality backup</string>
+    <string name="bit_spoof_snap_title">Snapchat spoof</string>
+    <string name="bit_spoof_snap_summary">Snapchat sees a stock Pixel</string>
+    <string name="bit_spoof_list_title">More apps as Pixel 10 Pro XL</string>
+    <string name="bit_spoof_note">Only device fingerprints and props. bitDroid never uses keyboxes, so strong integrity stays off. Turning on the fix needs Play services restarted.</string>
+    <string name="bit_island_look_category">Size &amp; position</string>
+    <string name="bit_island_w_title">Width scale</string>
+    <string name="bit_island_h_title">Height scale</string>
+    <string name="bit_island_x_title">Horizontal offset</string>
+    <string name="bit_island_y_title">Vertical offset</string>
+    <string name="bit_island_popup_title">Popup background</string>
+    <string-array name="bit_island_popup_entries" translatable="false">
+        <item>Black</item><item>Blur</item><item>Bloom</item>
+    </string-array>
+    <string-array name="bit_island_popup_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
 </resources>

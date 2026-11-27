@@ -39,22 +39,25 @@ public class BitFolderGridPreference extends Preference {
 
     private static final String[] XML = {
             "bit_folder_island", "bit_folder_statusbar", "bit_folder_lockscreen", "bit_folder_qs",
-            "bit_folder_volume", "bit_folder_motion", "bit_folder_look", "bit_folder_about" };
+            "bit_folder_volume", "bit_folder_motion", "bit_folder_look", "bit_folder_spoof", "bit_folder_about" };
     private static final int[] TITLES = {
             R.string.bit_folder_island_title, R.string.bit_folder_statusbar_title,
             R.string.bit_folder_lock_title, R.string.bit_folder_qs_title,
             R.string.bit_folder_volume_title, R.string.bit_folder_motion_title,
-            R.string.bit_folder_look_title, R.string.bit_folder_about_title };
+            R.string.bit_folder_look_title, R.string.bit_folder_spoof_title,
+            R.string.bit_folder_about_title };
     private static final int[] SUMMARIES = {
             R.string.bit_folder_island_summary, R.string.bit_folder_statusbar_summary,
             R.string.bit_folder_lock_summary, R.string.bit_folder_qs_summary,
             R.string.bit_folder_volume_summary, R.string.bit_folder_motion_summary,
-            R.string.bit_folder_look_summary, R.string.bit_folder_about_summary };
+            R.string.bit_folder_look_summary, R.string.bit_folder_spoof_summary,
+            R.string.bit_folder_about_summary };
     private static final int[] ICONS = {
             R.drawable.ic_bit_folder_island, R.drawable.ic_bit_folder_statusbar,
             R.drawable.ic_bit_folder_lock, R.drawable.ic_bit_folder_qs,
             R.drawable.ic_bit_folder_volume, R.drawable.ic_bit_folder_motion,
-            R.drawable.ic_bit_folder_look, R.drawable.ic_bit_folder_about };
+            R.drawable.ic_bit_folder_look, R.drawable.ic_bit_folder_spoof,
+            R.drawable.ic_bit_folder_about };
     // { shape tone, icon tone, card tone dark, card tone light }
     private static final int[][] TONES = {
             { android.R.color.system_accent1_200, android.R.color.system_accent1_900,

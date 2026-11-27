@@ -2,6 +2,7 @@
 <!-- bitDroid Enhancements folder: bit_folder_island -->
 <PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:key="bit_folder_island"
     android:title="@string/bit_folder_island_title">
 
@@ -14,6 +15,39 @@
             android:title="@string/bitdroid_island_title"
             android:summary="@string/bitdroid_island_summary"
             android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="bit_island_look"
+        android:title="@string/bit_island_look_category">
+
+        <com.android.settings.driftvane.BitStepperPreference
+            android:key="bitdroid_island_w"
+            android:title="@string/bit_island_w_title"
+            app:bitMin="50" app:bitMax="160" app:bitStep="5" app:bitDefault="100" app:bitUnit="%" />
+
+        <com.android.settings.driftvane.BitStepperPreference
+            android:key="bitdroid_island_h"
+            android:title="@string/bit_island_h_title"
+            app:bitMin="80" app:bitMax="140" app:bitStep="5" app:bitDefault="100" app:bitUnit="%" />
+
+        <com.android.settings.driftvane.BitStepperPreference
+            android:key="bitdroid_island_x"
+            android:title="@string/bit_island_x_title"
+            app:bitMin="-400" app:bitMax="400" app:bitStep="5" app:bitDefault="0" app:bitUnit="dp10" />
+
+        <com.android.settings.driftvane.BitStepperPreference
+            android:key="bitdroid_island_y"
+            android:title="@string/bit_island_y_title"
+            app:bitMin="-300" app:bitMax="300" app:bitStep="5" app:bitDefault="0" app:bitUnit="dp10" />
+
+        <lineageos.preference.SecureSettingListPreference
+            android:key="bitdroid_island_popup"
+            android:title="@string/bit_island_popup_title"
+            android:summary="%s"
+            android:entries="@array/bit_island_popup_entries"
+            android:entryValues="@array/bit_island_popup_values"
+            android:defaultValue="0" />
     </PreferenceCategory>
 
     <PreferenceCategory
