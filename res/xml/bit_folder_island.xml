@@ -21,6 +21,14 @@
         android:key="bit_island_look"
         android:title="@string/bit_island_look_category">
 
+        <lineageos.preference.SecureSettingListPreference
+            android:key="bitdroid_island_style"
+            android:title="@string/bit_island_style_title"
+            android:summary="%s"
+            android:entries="@array/bit_island_style_entries"
+            android:entryValues="@array/bit_island_style_values"
+            android:defaultValue="1" />
+
         <com.android.settings.driftvane.BitStepperPreference
             android:key="bitdroid_island_w"
             android:title="@string/bit_island_w_title"
