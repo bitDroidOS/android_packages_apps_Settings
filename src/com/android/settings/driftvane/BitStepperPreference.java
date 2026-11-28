@@ -30,20 +30,21 @@ import androidx.preference.PreferenceViewHolder;
  */
 public class BitStepperPreference extends Preference {
 
-    private static final String NS = "http://schemas.android.com/apk/res-auto";
-
     private final int mMin, mMax, mStep, mDefault;
     private final String mUnit;
     private int mValue;
 
     public BitStepperPreference(Context context, AttributeSet attrs) {
         super(context, attrs);
-        mMin = attrs.getAttributeIntValue(NS, "bitMin", 0);
-        mMax = attrs.getAttributeIntValue(NS, "bitMax", 100);
-        mStep = Math.max(1, attrs.getAttributeIntValue(NS, "bitStep", 1));
-        mDefault = attrs.getAttributeIntValue(NS, "bitDefault", 0);
-        String u = attrs.getAttributeValue(NS, "bitUnit");
+        android.content.res.TypedArray a = context.obtainStyledAttributes(
+                attrs, com.android.settings.R.styleable.BitStepperPreference);
+        mMin = a.getInt(com.android.settings.R.styleable.BitStepperPreference_bitMin, 0);
+        mMax = a.getInt(com.android.settings.R.styleable.BitStepperPreference_bitMax, 100);
+        mStep = Math.max(1, a.getInt(com.android.settings.R.styleable.BitStepperPreference_bitStep, 1));
+        mDefault = a.getInt(com.android.settings.R.styleable.BitStepperPreference_bitDefault, 0);
+        String u = a.getString(com.android.settings.R.styleable.BitStepperPreference_bitUnit);
         mUnit = u == null ? "" : u;
+        a.recycle();
         setLayoutResource(com.android.settings.R.layout.bit_stepper);
         setSelectable(false);
         setPersistent(false);

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid: attributes for BitStepperPreference (−/slider/+/reset) -->
+<resources>
+    <declare-styleable name="BitStepperPreference">
+        <attr name="bitMin" format="integer" />
+        <attr name="bitMax" format="integer" />
+        <attr name="bitStep" format="integer" />
+        <attr name="bitDefault" format="integer" />
+        <attr name="bitUnit" format="string" />
+    </declare-styleable>
+</resources>
