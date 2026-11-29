@@ -349,8 +349,34 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
                     androidx.preference.PreferenceViewHolder holder, int position) {
                 super.onBindViewHolder(holder, position);
                 Preference p = getItem(position);
+                float d = holder.itemView.getResources().getDisplayMetrics().density;
                 if (com.android.settings.widget.HomepagePreferenceLayoutHelper.isBitTile(p)) {
                     com.android.settings.widget.HomepagePreferenceLayoutHelper.styleBitTile(holder, p);
+                    // bitDroid: an even grid. 16dp to the screen edges (lined up with the search
+                    // bar and the top card), 12dp between tiles both ways.
+                    int edge = Math.round(16 * d), half = Math.round(6 * d);
+                    int start = edge, end = edge;
+                    RecyclerView rv = getListView();
+                    if (rv != null && rv.getLayoutManager()
+                            instanceof androidx.recyclerview.widget.GridLayoutManager) {
+                        androidx.recyclerview.widget.GridLayoutManager.SpanSizeLookup l =
+                                ((androidx.recyclerview.widget.GridLayoutManager) rv.getLayoutManager())
+                                        .getSpanSizeLookup();
+                        if (l.getSpanSize(position) == 1) {
+                            boolean left = l.getSpanIndex(position, 2) == 0;
+                            start = left ? edge : half;
+                            end = left ? half : edge;
+                        }
+                    }
+                    holder.itemView.setPaddingRelative(start, half, end, half);
+                } else if (p instanceof androidx.preference.PreferenceCategory) {
+                    // the untitled section breaks between groups take no room, so every gap is the same
+                    android.view.ViewGroup.LayoutParams lp = holder.itemView.getLayoutParams();
+                    if (lp != null) {
+                        lp.height = 0;
+                        holder.itemView.setLayoutParams(lp);
+                    }
+                    holder.itemView.setMinimumHeight(0);
                 }
             }
         };
@@ -371,7 +397,8 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
                     Preference p = ((androidx.preference.PreferenceGroupAdapter) a).getItem(position);
                     if (com.android.settings.widget.HomepagePreferenceLayoutHelper.isBitTile(p)
                             && !com.android.settings.widget.HomepagePreferenceLayoutHelper
-                                    .isWideBitTile(p)) {
+                                    .isWideBitTile(p)
+                            && !isLoneTile(p)) {
                         return 1;
                     }
                 }
@@ -379,6 +406,30 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
             }
         });
         return glm;
+    }
+
+    /**
+     * bitDroid: the last tile of a section with an odd number of tiles takes the whole row, so the
+     * grid never has a hole next to it.
+     */
+    private static boolean isLoneTile(Preference p) {
+        androidx.preference.PreferenceGroup g = p.getParent();
+        if (g == null) return false;
+        int n = 0, mine = -1;
+        for (int i = 0; i < g.getPreferenceCount(); i++) {
+            Preference c = g.getPreference(i);
+            if (!c.isVisible()) continue;
+            if (!com.android.settings.widget.HomepagePreferenceLayoutHelper.isBitTile(c)
+                    || com.android.settings.widget.HomepagePreferenceLayoutHelper.isWideBitTile(c)) {
+                // a full-width item restarts the pairs
+                if (mine >= 0) break;
+                n = 0;
+                continue;
+            }
+            if (c == p) mine = n;
+            n++;
+        }
+        return mine >= 0 && n % 2 == 1 && mine == n - 1;
     }
 
     @Override

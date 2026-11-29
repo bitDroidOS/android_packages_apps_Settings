@@ -268,6 +268,24 @@ public class HomepagePreferenceLayoutHelper {
         int pad = Math.round(11 * d);
         icon.setPadding(pad, pad, pad, pad);
         icon.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
+        // The homepage icons are a colored circle with the symbol on top; tinting all of it made a
+        // plain dot. Show just the symbol (the top layer) on our Bloom shape.
+        android.graphics.drawable.Drawable src = mPreference.getIcon();
+        if (src instanceof android.graphics.drawable.LayerDrawable) {
+            android.graphics.drawable.LayerDrawable ld = (android.graphics.drawable.LayerDrawable) src;
+            if (ld.getNumberOfLayers() >= 2) {
+                android.graphics.drawable.Drawable fg = ld.getDrawable(ld.getNumberOfLayers() - 1);
+                // TintDrawable paints its own color; take the plain symbol inside it
+                if (fg instanceof android.graphics.drawable.DrawableWrapper
+                        && ((android.graphics.drawable.DrawableWrapper) fg).getDrawable() != null) {
+                    fg = ((android.graphics.drawable.DrawableWrapper) fg).getDrawable();
+                }
+                if (fg != null) {
+                    android.graphics.drawable.Drawable.ConstantState cs = fg.getConstantState();
+                    icon.setImageDrawable(cs != null ? cs.newDrawable(icon.getResources()).mutate() : fg);
+                }
+            }
+        }
         icon.setImageTintList(android.content.res.ColorStateList.valueOf(ctx.getColor(tone[1])));
     }
 }
