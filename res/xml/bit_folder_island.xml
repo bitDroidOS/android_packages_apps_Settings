@@ -57,6 +57,12 @@
             android:entryValues="@array/bit_island_popup_values"
             android:defaultValue="0" />
 
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bitdroid_island_msgs"
+            android:title="@string/bit_island_msgs_title"
+            android:summary="@string/bit_island_msgs_summary"
+            android:defaultValue="true" />
+
         <lineageos.preference.SecureSettingSwitchPreference
             android:key="bitdroid_island_outline"
             android:title="@string/bit_island_outline_title"

@@ -138,6 +138,8 @@
     <string name="bit_island_x_title">Horizontal offset</string>
     <string name="bit_island_y_title">Vertical offset</string>
     <string name="bit_island_popup_title">Popup background</string>
+    <string name="bit_island_msgs_title">Notifications in the island</string>
+    <string name="bit_island_msgs_summary">New notifications drop out of the island instead of a banner. Calls and alarms stay the same</string>
     <string name="bit_island_outline_title">Color border</string>
     <string name="bit_island_outline_summary">A thin outline in the app\'s color around the Capsule island and its cards</string>
     <string name="bit_island_style_title">Island style</string>
