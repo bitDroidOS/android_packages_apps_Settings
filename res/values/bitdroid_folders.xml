@@ -157,4 +157,55 @@
     <string-array name="bit_charge_anim_values" translatable="false">
         <item>0</item><item>1</item><item>2</item>
     </string-array>
+    <string name="bit_clock_style_title">Clock style</string>
+    <string-array name="bit_clock_style_entries" translatable="false">
+        <item>Stock (Bloom cookie)</item>
+        <item>Bloom bold</item>
+        <item>Thin</item>
+        <item>Stacked</item>
+        <item>Cookie</item>
+        <item>Pill</item>
+        <item>Analog Bloom</item>
+        <item>Words</item>
+        <item>Neon</item>
+        <item>Serif</item>
+        <item>Outline</item>
+        <item>Gradient</item>
+        <item>Flip</item>
+        <item>Dots</item>
+        <item>Ring</item>
+        <item>Big minute</item>
+        <item>Vertical</item>
+        <item>Date</item>
+        <item>Glass</item>
+        <item>Binary</item>
+        <item>Mood cookie</item>
+        <item>Split color</item>
+        <item>Typewriter</item>
+    </string-array>
+    <string-array name="bit_clock_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+    </string-array>
 </resources>

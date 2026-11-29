@@ -10,6 +10,13 @@
         android:title="@string/bitdroid_clock_category">
 
         <com.android.settings.driftvane.SystemSettingListPreference
+            android:key="bitdroid_clock_style"
+            android:title="@string/bit_clock_style_title"
+            android:summary="%s"
+            android:entries="@array/bit_clock_style_entries"
+            android:entryValues="@array/bit_clock_style_values"
+            android:defaultValue="0" />
+        <com.android.settings.driftvane.SystemSettingListPreference
             android:key="bitdroid_clock_shape"
             android:title="@string/bitdroid_clock_shape_title"
             android:summary="%s"
