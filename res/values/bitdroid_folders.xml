@@ -151,4 +151,10 @@
     <string-array name="bit_island_popup_values" translatable="false">
         <item>0</item><item>1</item><item>2</item>
     </string-array>
+    <string-array name="bit_charge_anim_entries" translatable="false">
+        <item>Off (system ripple)</item><item>Liquid wave</item><item>Charging ring (full-by time and watts)</item>
+    </string-array>
+    <string-array name="bit_charge_anim_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
 </resources>

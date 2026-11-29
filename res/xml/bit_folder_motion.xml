@@ -30,10 +30,12 @@
             android:defaultValue="false" />
 
         
-        <lineageos.preference.SecureSettingSwitchPreference
+        <com.android.settings.driftvane.BitSecureListPreference
             android:key="bitdroid_charge_wave"
             android:title="@string/bitdroid_charge_wave_title"
-            android:summary="@string/bitdroid_charge_wave_summary"
-            android:defaultValue="false" />
+            android:summary="%s"
+            android:entries="@array/bit_charge_anim_entries"
+            android:entryValues="@array/bit_charge_anim_values"
+            android:defaultValue="0" />
     </PreferenceCategory>
 </PreferenceScreen>
