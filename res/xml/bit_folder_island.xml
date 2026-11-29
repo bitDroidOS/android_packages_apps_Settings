@@ -21,7 +21,7 @@
         android:key="bit_island_look"
         android:title="@string/bit_island_look_category">
 
-        <lineageos.preference.SecureSettingListPreference
+        <com.android.settings.driftvane.BitSecureListPreference
             android:key="bitdroid_island_style"
             android:title="@string/bit_island_style_title"
             android:summary="%s"
@@ -49,7 +49,7 @@
             android:title="@string/bit_island_y_title"
             app:bitMin="-300" app:bitMax="300" app:bitStep="5" app:bitDefault="0" app:bitUnit="dp10" />
 
-        <lineageos.preference.SecureSettingListPreference
+        <com.android.settings.driftvane.BitSecureListPreference
             android:key="bitdroid_island_popup"
             android:title="@string/bit_island_popup_title"
             android:summary="%s"
