@@ -6,6 +6,15 @@
     android:title="@string/bit_folder_volume_title">
 
     <PreferenceCategory
+        android:key="bit_vol_bitdroid"
+        android:title="@string/bit_volume_panels_title">
+
+        <com.android.settings.driftvane.BitVolumeStylePreference
+            android:key="bitdroid_volume_style"
+            android:title="@string/bit_volume_panels_title" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="bit_vol"
         android:title="@string/driftvane_volume_category">
 

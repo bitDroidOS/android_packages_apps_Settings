@@ -111,7 +111,7 @@
     <string name="driftvane_icons_category">Status bar icons</string>
     <string name="driftvane_signal_icons_title">Signal icon style</string>
     <string name="driftvane_wifi_icons_title">Wi-Fi icon style</string>
-    <string name="driftvane_iconpack_default">Forlorn (default)</string>
+    <string name="driftvane_iconpack_default">System (default)</string>
     <string name="driftvane_battery_style_title">Battery style</string>
     <string name="driftvane_battery_style_default">Default (from Status bar settings)</string>
     <!-- Restart SystemUI -->

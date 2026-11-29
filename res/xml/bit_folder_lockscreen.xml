@@ -11,6 +11,23 @@
         android:selectable="false" />
 
     <PreferenceCategory
+        android:key="bit_lock_layout_cat"
+        android:title="@string/bit_lock_layout_cat">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bitdroid_lock_layout"
+            android:title="@string/bit_lock_layout_title"
+            android:summary="@string/bit_lock_layout_summary"
+            android:defaultValue="false" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bitdroid_island_reveal"
+            android:title="@string/bit_island_reveal_title"
+            android:summary="@string/bit_island_reveal_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="bit_lock_clock"
         android:title="@string/bitdroid_clock_category">
 
@@ -20,7 +37,7 @@
             android:summary="%s"
             android:entries="@array/bit_clock_style_entries"
             android:entryValues="@array/bit_clock_style_values"
-            android:defaultValue="2" />
+            android:defaultValue="7" />
         <com.android.settings.driftvane.SystemSettingListPreference
             android:key="bitdroid_clock_shape"
             android:title="@string/bitdroid_clock_shape_title"

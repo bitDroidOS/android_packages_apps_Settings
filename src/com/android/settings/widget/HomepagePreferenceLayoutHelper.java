@@ -230,14 +230,15 @@ public class HomepagePreferenceLayoutHelper {
         boolean night = (ctx.getResources().getConfiguration().uiMode
                 & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
                 == android.content.res.Configuration.UI_MODE_NIGHT_YES;
-        int color = ctx.getColor(BLOOM_CARDS[(h / 4) % BLOOM_CARDS.length][night ? 0 : 1]);
+        // One UI style: every row on the same calm surface; the color lives in the icon
+        int color = ctx.getColor(night ? android.R.color.system_neutral1_900 : android.R.color.system_neutral1_50);
         float d = ctx.getResources().getDisplayMetrics().density;
         android.graphics.drawable.GradientDrawable bg = new android.graphics.drawable.GradientDrawable();
         bg.setColor(color);
-        bg.setCornerRadius(28 * d);
+        bg.setCornerRadius(26 * d);
         android.graphics.drawable.GradientDrawable mask = new android.graphics.drawable.GradientDrawable();
         mask.setColor(0xFFFFFFFF);
-        mask.setCornerRadius(28 * d);
+        mask.setCornerRadius(26 * d);
         card.setBackground(new android.graphics.drawable.RippleDrawable(
                 android.content.res.ColorStateList.valueOf(night ? 0x33FFFFFF : 0x22000000), bg, mask));
         card.setDuplicateParentStateEnabled(true);
@@ -251,12 +252,8 @@ public class HomepagePreferenceLayoutHelper {
         String key = mPreference.getKey() == null ? "" : mPreference.getKey();
         int h = Math.abs(key.hashCode());
         android.graphics.Path path;
-        switch (h % 4) {
-            case 0: path = bloomPath(9, 0.075f, 0f); break;              // cookie
-            case 1: path = bloomPath(4, 0.13f, (float) (Math.PI / 4)); break; // clover
-            case 2: path = bloomPath(12, 0.05f, 0f); break;             // sunny
-            default: path = softSquare(); break;                         // soft square
-        }
+        // the bitDroid icon shape for every page
+        path = softSquare();
         int[] tone = BLOOM_TONES[(h / 4) % BLOOM_TONES.length];
         android.content.Context ctx = icon.getContext();
         android.graphics.drawable.ShapeDrawable bg = new android.graphics.drawable.ShapeDrawable(
@@ -265,7 +262,7 @@ public class HomepagePreferenceLayoutHelper {
         bg.getPaint().setAntiAlias(true);
         icon.setBackground(bg);
         float d = icon.getResources().getDisplayMetrics().density;
-        int pad = Math.round(11 * d);
+        int pad = Math.round(10 * d);
         icon.setPadding(pad, pad, pad, pad);
         icon.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
         // The homepage icons are a colored circle with the symbol on top; tinting all of it made a

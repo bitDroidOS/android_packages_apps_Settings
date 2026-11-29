@@ -138,6 +138,12 @@
     <string name="bit_island_x_title">Horizontal offset</string>
     <string name="bit_island_y_title">Vertical offset</string>
     <string name="bit_island_popup_title">Popup background</string>
+    <string name="bit_volume_panels_title">Volume panel</string>
+    <string name="bit_lock_layout_cat">Layout</string>
+    <string name="bit_lock_layout_title">bitDroid lock layout</string>
+    <string name="bit_lock_layout_summary">The full music player sits in the middle of the lock screen instead of the small pill at the bottom</string>
+    <string name="bit_island_reveal_title">Island screen on/off</string>
+    <string name="bit_island_reveal_summary">The screen shrinks into the camera island when it turns off and grows out of it when it turns on</string>
     <string name="bit_glass_shade_title">Frosted shade</string>
     <string name="bit_glass_shade_summary">See your wallpaper or app blurred behind Quick Settings and notifications</string>
     <string name="bit_island_msgs_title">Notifications in the island</string>

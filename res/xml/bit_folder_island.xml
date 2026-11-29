@@ -72,7 +72,7 @@
             android:key="bitdroid_island_outline"
             android:title="@string/bit_island_outline_title"
             android:summary="@string/bit_island_outline_summary"
-            android:defaultValue="false" />
+            android:defaultValue="true" />
     </PreferenceCategory>
 
     <PreferenceCategory
