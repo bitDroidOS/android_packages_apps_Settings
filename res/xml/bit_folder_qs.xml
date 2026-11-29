@@ -9,6 +9,12 @@
         android:key="bit_qs"
         android:title="@string/driftvane_qs_category">
 
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bitdroid_glass_shade"
+            android:title="@string/bit_glass_shade_title"
+            android:summary="@string/bit_glass_shade_summary"
+            android:defaultValue="true" />
+
 
         <lineageos.preference.SecureSettingSwitchPreference
             android:key="driftvane_qs_hub"

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid 2: the backdrop for Settings page previews, like a glowing wallpaper -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:type="radial" android:gradientRadius="420dp" android:centerX="0.3" android:centerY="0.2"
+        android:startColor="#FF5B47C9" android:centerColor="#FF1D1A2E" android:endColor="#FF0E1230"/>
+    <corners android:radius="30dp"/>
+</shape>

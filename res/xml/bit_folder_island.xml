@@ -6,6 +6,11 @@
     android:key="bit_folder_island"
     android:title="@string/bit_folder_island_title">
 
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="bit_island_preview"
+        android:layout="@layout/bitdroid_preview_island"
+        android:selectable="false" />
+
     <PreferenceCategory
         android:key="bit_island_main"
         android:title="@string/bit_folder_island_title">

@@ -138,6 +138,8 @@
     <string name="bit_island_x_title">Horizontal offset</string>
     <string name="bit_island_y_title">Vertical offset</string>
     <string name="bit_island_popup_title">Popup background</string>
+    <string name="bit_glass_shade_title">Frosted shade</string>
+    <string name="bit_glass_shade_summary">See your wallpaper or app blurred behind Quick Settings and notifications</string>
     <string name="bit_island_msgs_title">Notifications in the island</string>
     <string name="bit_island_msgs_summary">New notifications drop out of the island instead of a banner. Calls and alarms stay the same</string>
     <string name="bit_island_outline_title">Color border</string>

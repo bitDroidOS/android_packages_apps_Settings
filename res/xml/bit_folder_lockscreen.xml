@@ -5,6 +5,11 @@
     android:key="bit_folder_lockscreen"
     android:title="@string/bit_folder_lock_title">
 
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="bit_lock_preview"
+        android:layout="@layout/bitdroid_preview_lock"
+        android:selectable="false" />
+
     <PreferenceCategory
         android:key="bit_lock_clock"
         android:title="@string/bitdroid_clock_category">
