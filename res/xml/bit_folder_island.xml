@@ -56,6 +56,12 @@
             android:entries="@array/bit_island_popup_entries"
             android:entryValues="@array/bit_island_popup_values"
             android:defaultValue="0" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="bitdroid_island_outline"
+            android:title="@string/bit_island_outline_title"
+            android:summary="@string/bit_island_outline_summary"
+            android:defaultValue="false" />
     </PreferenceCategory>
 
     <PreferenceCategory
