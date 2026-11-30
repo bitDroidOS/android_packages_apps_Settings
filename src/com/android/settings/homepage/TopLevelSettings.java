@@ -352,9 +352,17 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
                 float d = holder.itemView.getResources().getDisplayMetrics().density;
                 if (com.android.settings.widget.HomepagePreferenceLayoutHelper.isBitTile(p)) {
                     com.android.settings.widget.HomepagePreferenceLayoutHelper.styleBitTile(holder, p);
+                    // one line each, so every tile in a row is exactly the same height
+                    for (int id : new int[] {android.R.id.title, android.R.id.summary}) {
+                        View tv = holder.findViewById(id);
+                        if (tv instanceof android.widget.TextView) {
+                            ((android.widget.TextView) tv).setSingleLine(true);
+                            ((android.widget.TextView) tv).setEllipsize(android.text.TextUtils.TruncateAt.END);
+                        }
+                    }
                     // bitDroid: an even grid. 16dp to the screen edges (lined up with the search
                     // bar and the top card), 12dp between tiles both ways.
-                    int edge = Math.round(16 * d), half = Math.round(4 * d);
+                    int edge = Math.round(16 * d), half = Math.round(6 * d);
                     int start = edge, end = edge;
                     RecyclerView rv = getListView();
                     if (rv != null && rv.getLayoutManager()
@@ -368,26 +376,60 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
                             end = left ? half : edge;
                         }
                     }
-                    holder.itemView.setPaddingRelative(start, half, end, half);
+                    // set the spacing now, and again after the list has swapped this row's
+                    // background (swapping a background resets a view's padding, which is what
+                    // made some rows touch and others sit far apart)
+                    final View item = holder.itemView;
+                    final int fs = start, fe = end, fh = half;
+                    item.setPaddingRelative(fs, fh, fe, fh);
+                    item.post(() -> {
+                        item.setBackground(null);
+                        item.setPaddingRelative(fs, fh, fe, fh);
+                    });
                 } else if (p instanceof androidx.preference.PreferenceCategory) {
                     // the untitled section breaks between groups take no room, so every gap is the same
-                    android.view.ViewGroup.LayoutParams lp = holder.itemView.getLayoutParams();
-                    if (lp != null) {
-                        // a little more room between sections than between rows
-                        lp.height = Math.round(10 * d);
-                        holder.itemView.setLayoutParams(lp);
-                    }
-                    holder.itemView.setMinimumHeight(0);
+                    final View cat = holder.itemView;
+                    Runnable flat = () -> {
+                        android.view.ViewGroup.LayoutParams lp = cat.getLayoutParams();
+                        if (lp != null && lp.height != 0) {
+                            lp.height = 0;
+                            cat.setLayoutParams(lp);
+                        }
+                        cat.setMinimumHeight(0);
+                        cat.setPadding(0, 0, 0, 0);
+                        cat.setBackground(null);
+                    };
+                    flat.run();
+                    cat.post(flat);
                 }
             }
         };
     }
 
-    // bitDroid Settings home (One UI style): one column of full-width rows, so nothing can be
-    // out of line.
+    // bitDroid Bloom Settings: a two-column home page. The everyday pages are bento tiles side by
+    // side; headers, Enhancements and the rest stay full width.
     @Override
     public RecyclerView.LayoutManager onCreateLayoutManager() {
-        return new androidx.recyclerview.widget.LinearLayoutManager(getContext());
+        androidx.recyclerview.widget.GridLayoutManager glm =
+                new androidx.recyclerview.widget.GridLayoutManager(getContext(), 2);
+        glm.setSpanSizeLookup(new androidx.recyclerview.widget.GridLayoutManager.SpanSizeLookup() {
+            @Override
+            public int getSpanSize(int position) {
+                RecyclerView rv = getListView();
+                RecyclerView.Adapter<?> a = rv == null ? null : rv.getAdapter();
+                if (a instanceof androidx.preference.PreferenceGroupAdapter) {
+                    Preference p = ((androidx.preference.PreferenceGroupAdapter) a).getItem(position);
+                    if (com.android.settings.widget.HomepagePreferenceLayoutHelper.isBitTile(p)
+                            && !com.android.settings.widget.HomepagePreferenceLayoutHelper
+                                    .isWideBitTile(p)
+                            && !isLoneTile(p)) {
+                        return 1;
+                    }
+                }
+                return 2;
+            }
+        });
+        return glm;
     }
 
     /**
