@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: DriftVaneOS
+     SPDX-License-Identifier: Apache-2.0
+     bitDroid Enhancements: every setting lives in a folder, shown as a grid of Bloom cards.
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="driftvane_enhancements"
+    android:title="@string/driftvane_enhancements_title">
+
+        <com.android.settings.driftvane.DriftRestartSystemUiPreference
+        android:key="driftvane_restart_systemui"
+        android:title="@string/driftvane_restart_systemui_title"
+        android:summary="@string/driftvane_restart_systemui_summary"
+        android:icon="@drawable/ic_driftvane_restart" />
+
+        <Preference
+            android:key="bitdroid_rcs_setup"
+            android:title="@string/bit_rcs_setup_title"
+            android:summary="@string/bit_rcs_setup_summary"
+            android:icon="@drawable/ic_driftvane_restart">
+            <intent android:action="android.settings.MANAGE_DEFAULT_APPS_SETTINGS" />
+        </Preference>
+</PreferenceScreen>

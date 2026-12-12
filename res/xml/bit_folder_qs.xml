@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid Enhancements folder: bit_folder_qs -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="bit_folder_qs"
+    android:title="@string/bit_folder_qs_title">
+
+    <PreferenceCategory
+        android:key="bit_qs"
+        android:title="@string/driftvane_qs_category">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bitdroid_glass_shade"
+            android:title="@string/bit_glass_shade_title"
+            android:summary="@string/bit_glass_shade_summary"
+            android:defaultValue="true" />
+
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="driftvane_qs_hub"
+            android:title="@string/driftvane_qs_hub_title"
+            android:summary="@string/driftvane_qs_hub_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SecureSettingSwitchPreference
+            android:key="driftvane_qs_classic"
+            android:title="@string/driftvane_qs_classic_title"
+            android:summary="@string/driftvane_qs_classic_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

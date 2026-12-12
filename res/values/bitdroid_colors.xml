@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bitdroid_search_stroke">#FF7C5CFF</color>
+    <color name="bitdroid_search_fill">#147C5CFF</color>
+    <!-- bitDroid: About phone header text, readable on light and dark cards -->
+    <color name="bit_about_title">@android:color/system_accent1_900</color>
+    <color name="bit_about_tag">@android:color/system_accent1_700</color>
+    <color name="bit_about_text">@android:color/system_neutral1_900</color>
+    <color name="bit_about_sub">@android:color/system_neutral2_700</color>
+</resources>

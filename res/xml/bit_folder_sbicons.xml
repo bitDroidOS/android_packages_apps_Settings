@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid Enhancements folder: bit_folder_sbicons -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="bit_folder_sbicons"
+    android:title="@string/bit_sb_icons_title">
+
+    <PreferenceCategory
+        android:key="bit_sbicons"
+        android:title="@string/bit_sb_icons_title">
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_airplane"
+            android:title="@string/bit_icon_airplane" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_alarm_clock"
+            android:title="@string/bit_icon_alarm" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_bluetooth"
+            android:title="@string/bit_icon_bluetooth" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_cast"
+            android:title="@string/bit_icon_cast" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_hotspot"
+            android:title="@string/bit_icon_hotspot" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_location"
+            android:title="@string/bit_icon_location" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_mobile"
+            android:title="@string/bit_icon_mobile" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_wifi"
+            android:title="@string/bit_icon_wifi" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_ethernet"
+            android:title="@string/bit_icon_ethernet" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_volume"
+            android:title="@string/bit_icon_volume" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_zen"
+            android:title="@string/bit_icon_zen" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_vpn"
+            android:title="@string/bit_icon_vpn" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_headset"
+            android:title="@string/bit_icon_headset" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_rotate"
+            android:title="@string/bit_icon_rotate" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_nfc"
+            android:title="@string/bit_icon_nfc" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_data_saver"
+            android:title="@string/bit_icon_data_saver" />
+
+        <com.android.settings.driftvane.BitIconSwitchPreference
+            android:key="bit_icon_managed_profile"
+            android:title="@string/bit_icon_work" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: bitDroid
+     SPDX-License-Identifier: Apache-2.0 -->
+<!-- bitDroid: About phone header card -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="12dp"
+    android:background="@drawable/bitdroid_about_card"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="24dp">
+
+    <ImageView
+        android:id="@+id/bitdroid_about_logo"
+        android:layout_width="88dp"
+        android:layout_height="88dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/bitdroid_about_logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:fontFamily="google-sans"
+        android:text="bitDroid"
+        android:textColor="@color/bit_about_title"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:text="made to bloom."
+        android:textColor="@color/bit_about_tag"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/bitdroid_about_version"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:fontFamily="google-sans"
+        android:textColor="@color/bit_about_text"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/bitdroid_about_device"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="google-sans"
+        android:textColor="@color/bit_about_sub"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/bitdroid_about_maintainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="google-sans"
+        android:textColor="@color/bit_about_sub"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/bitdroid_about_site"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:background="@drawable/bitdroid_about_pill"
+            android:gravity="center"
+            android:paddingHorizontal="20dp"
+            android:text="Website"
+            android:textColor="@android:color/system_accent1_50"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/bitdroid_about_source"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/bitdroid_about_pill"
+            android:gravity="center"
+            android:paddingHorizontal="20dp"
+            android:text="Source"
+            android:textColor="@android:color/system_accent1_50"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

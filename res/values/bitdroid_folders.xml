@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid Enhancements folders -->
+<resources>
+    <string name="bit_folder_island_title">Island &amp; live activities</string>
+    <string name="bit_folder_island_summary">The island, what shows in it, dynamic bar</string>
+    <string name="bit_island_events_category">Shows in the island</string>
+    <string name="bit_folder_statusbar_title">Status bar</string>
+    <string name="bit_folder_statusbar_summary">Style, clock, battery, icons, traffic</string>
+    <string name="bit_folder_lock_title">Lock screen</string>
+    <string name="bit_folder_lock_summary">Clock cookie, glance, fingerprint</string>
+    <string name="bit_folder_qs_title">Quick Settings</string>
+    <string name="bit_folder_qs_summary">Bloom tiles and the player row</string>
+    <string name="bit_folder_volume_title">Volume</string>
+    <string name="bit_folder_volume_summary">Bloom volume panel</string>
+    <string name="bit_folder_motion_title">Feel &amp; motion</string>
+    <string name="bit_folder_motion_summary">Haptics, Edge Bloom, charging wave</string>
+    <string name="bit_folder_look_title">Look</string>
+    <string name="bit_folder_look_summary">Wallpapers, pure black</string>
+    <string name="bit_folder_about_title">bitDroid</string>
+    <string name="bit_folder_about_summary">Community, news, credits</string>
+    <string name="bit_folders_hello">Make it yours</string>
+
+    <string name="bit_sb_clock_category">Clock</string>
+    <string name="bit_sb_clock_position_title">Clock position</string>
+    <string name="bit_sb_clock_seconds_title">Show seconds</string>
+    <string name="bit_sb_clock_seconds_summary">Show hours, minutes and seconds</string>
+    <string name="bit_sb_clock_auto_hide_title">Auto hide</string>
+    <string name="bit_sb_clock_auto_hide_summary">Hide the clock on the home screen</string>
+    <string name="bit_sb_am_pm_title">AM/PM style</string>
+    <string name="bit_sb_battery_category">Battery</string>
+    <string name="bit_sb_battery_style_title">Battery icon style</string>
+    <string name="bit_sb_battery_percent_title">Battery percentage</string>
+    <string name="bit_sb_more_category">More</string>
+    <string name="bit_sb_pulldown_title">Quick pulldown</string>
+    <string name="bit_sb_icons_title">System icons</string>
+    <string name="bit_sb_icons_summary">Choose which icons show in the status bar</string>
+    <string name="bit_sb_traffic_category">Network traffic</string>
+    <string name="bit_sb_traffic_mode_title">Network traffic monitor</string>
+    <string name="bit_sb_traffic_position_title">Position</string>
+    <string name="bit_sb_traffic_units_title">Units</string>
+    <string name="bit_sb_traffic_show_units_title">Show units</string>
+    <string name="bit_sb_traffic_autohide_title">Auto hide</string>
+    <string name="bit_sb_traffic_autohide_summary">Hide when there\'s no traffic</string>
+    <string name="bit_sb_traffic_arrows_title">Hide arrows</string>
+    <string name="bit_sb_traffic_arrows_summary">Hide the up and down arrows</string>
+
+    <string name="bit_icon_airplane">Airplane mode</string>
+    <string name="bit_icon_alarm">Alarm</string>
+    <string name="bit_icon_bluetooth">Bluetooth</string>
+    <string name="bit_icon_cast">Cast</string>
+    <string name="bit_icon_hotspot">Hotspot</string>
+    <string name="bit_icon_location">Location</string>
+    <string name="bit_icon_mobile">Mobile data</string>
+    <string name="bit_icon_wifi">Wi-Fi</string>
+    <string name="bit_icon_ethernet">Ethernet</string>
+    <string name="bit_icon_volume">Vibrate and silent</string>
+    <string name="bit_icon_zen">Do Not Disturb</string>
+    <string name="bit_icon_vpn">VPN</string>
+    <string name="bit_icon_headset">Headset</string>
+    <string name="bit_icon_rotate">Rotation</string>
+    <string name="bit_icon_nfc">NFC</string>
+    <string name="bit_icon_data_saver">Data Saver</string>
+    <string name="bit_icon_work">Work profile</string>
+
+    <string name="bit_pure_black_title">Pure black</string>
+    <string name="bit_pure_black_summary">Use pure black backgrounds in dark theme</string>
+
+    <string-array name="bit_sb_clock_position_entries" translatable="false">
+        <item>Right</item><item>Center</item><item>Left</item>
+    </string-array>
+    <string-array name="bit_sb_clock_position_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
+    <string-array name="bit_sb_am_pm_entries" translatable="false">
+        <item>Normal</item><item>Small</item><item>Hidden</item>
+    </string-array>
+    <string-array name="bit_sb_am_pm_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
+    <string-array name="bit_sb_battery_style_entries" translatable="false">
+        <item>Icon</item><item>Circle</item><item>Text</item><item>Dotted circle</item>
+    </string-array>
+    <string-array name="bit_sb_battery_style_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item><item>3</item>
+    </string-array>
+    <string-array name="bit_sb_battery_percent_entries" translatable="false">
+        <item>Hidden</item><item>Inside the icon</item><item>Next to the icon</item>
+    </string-array>
+    <string-array name="bit_sb_battery_percent_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
+    <string-array name="bit_sb_pulldown_entries" translatable="false">
+        <item>Off</item><item>Right side</item><item>Left side</item>
+    </string-array>
+    <string-array name="bit_sb_pulldown_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
+    <string-array name="bit_sb_traffic_mode_entries" translatable="false">
+        <item>Off</item><item>Upload</item><item>Download</item><item>Upload and download</item>
+    </string-array>
+    <string-array name="bit_sb_traffic_mode_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item><item>3</item>
+    </string-array>
+    <string-array name="bit_sb_traffic_position_entries" translatable="false">
+        <item>Start</item><item>Center</item><item>End</item>
+    </string-array>
+    <string-array name="bit_sb_traffic_position_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
+    <string-array name="bit_sb_traffic_units_entries" translatable="false">
+        <item>kbit/s</item><item>Mbit/s</item><item>kB/s</item><item>MB/s</item><item>Automatic</item>
+    </string-array>
+    <string-array name="bit_sb_traffic_units_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item><item>3</item><item>4</item>
+    </string-array>
+    <string-array name="bit_sb_traffic_show_units_entries" translatable="false">
+        <item>Off</item><item>On</item><item>Compact</item>
+    </string-array>
+    <string-array name="bit_sb_traffic_show_units_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
+    <string name="bit_folder_spoof_title">Spoofing</string>
+    <string name="bit_folder_spoof_summary">Play Integrity, RCS, Pixel props</string>
+    <string name="bit_spoof_pif_category">Play Integrity</string>
+    <string name="bit_spoof_pif_title">Play Integrity fix</string>
+    <string name="bit_spoof_pif_summary">Show Google Play a certified Pixel, for RCS, Wallet basics and the Play Store</string>
+    <string name="bit_spoof_fp_title">Fingerprint</string>
+    <string name="bit_spoof_apps_category">App spoofing</string>
+    <string name="bit_spoof_photos_title">Google Photos as Pixel XL</string>
+    <string name="bit_spoof_photos_summary">Unlimited original-quality backup</string>
+    <string name="bit_spoof_snap_title">Snapchat spoof</string>
+    <string name="bit_spoof_snap_summary">Snapchat sees a stock Pixel</string>
+    <string name="bit_spoof_list_title">More apps as Pixel 10 Pro XL</string>
+    <string name="bit_spoof_note">Only device fingerprints and props. bitDroid never uses keyboxes, so strong integrity stays off. Turning on the fix needs Play services restarted.</string>
+    <string name="bit_island_look_category">Size &amp; position</string>
+    <string name="bit_island_w_title">Width scale</string>
+    <string name="bit_island_h_title">Height scale</string>
+    <string name="bit_island_x_title">Horizontal offset</string>
+    <string name="bit_island_y_title">Vertical offset</string>
+    <string name="bit_island_popup_title">Popup background</string>
+    <string name="bit_volume_panels_title">Volume panel</string>
+    <string name="bit_lock_layout_cat">Layout</string>
+    <string name="bit_lock_layout_title">bitDroid lock layout</string>
+    <string name="bit_lock_layout_summary">The full music player sits in the middle of the lock screen instead of the small pill at the bottom</string>
+    <string name="bit_island_reveal_title">Island screen on/off</string>
+    <string name="bit_island_reveal_summary">The screen shrinks into the camera island when it turns off and grows out of it when it turns on</string>
+    <string name="bit_glass_shade_title">Frosted shade</string>
+    <string name="bit_glass_shade_summary">See your wallpaper or app blurred behind Quick Settings and notifications</string>
+    <string name="bit_island_msgs_title">Notifications in the island</string>
+    <string name="bit_island_msgs_summary">New notifications drop out of the island instead of a banner. Calls and alarms stay the same</string>
+    <string name="bit_island_outline_title">Color border</string>
+    <string name="bit_island_outline_summary">A thin outline in the app\'s color around the Capsule island and its cards</string>
+    <string name="bit_island_style_title">Island style</string>
+    <string name="bit_island_color_title">Color</string>
+    <string name="bit_island_shape_title">Shape</string>
+    <string-array name="bit_island_color_entries" translatable="false">
+        <item>From the album art</item><item>Black</item><item>bitDroid (violet to pink)</item><item>Wallpaper</item>
+    </string-array>
+    <string-array name="bit_island_color_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item><item>3</item>
+    </string-array>
+    <string-array name="bit_island_shape_entries" translatable="false">
+        <item>Rounded square</item><item>Pill</item>
+    </string-array>
+    <string-array name="bit_island_shape_values" translatable="false">
+        <item>0</item><item>1</item>
+    </string-array>
+    <string-array name="bit_island_style_entries" translatable="false">
+        <item>Bloom (splits in two)</item><item>Capsule (tap for cards, swipe between)</item>
+    </string-array>
+    <string-array name="bit_island_style_values" translatable="false">
+        <item>0</item><item>1</item>
+    </string-array>
+    <string-array name="bit_island_popup_entries" translatable="false">
+        <item>Black</item><item>Blur</item><item>Bloom</item>
+    </string-array>
+    <string-array name="bit_island_popup_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
+    <string-array name="bit_charge_anim_entries" translatable="false">
+        <item>Off (system ripple)</item><item>Liquid wave</item><item>Charging ring (full-by time and watts)</item>
+    </string-array>
+    <string-array name="bit_charge_anim_values" translatable="false">
+        <item>0</item><item>1</item><item>2</item>
+    </string-array>
+    <string name="bit_clock_style_title">Clock style</string>
+    <string-array name="bit_clock_style_entries" translatable="false">
+        <item>Stock (Bloom cookie)</item>
+        <item>Bloom bold</item>
+        <item>Thin</item>
+        <item>Stacked</item>
+        <item>Cookie</item>
+        <item>Pill</item>
+        <item>Analog Bloom</item>
+        <item>Words</item>
+        <item>Neon</item>
+        <item>Serif</item>
+        <item>Outline</item>
+        <item>Gradient</item>
+        <item>Flip</item>
+        <item>Dots</item>
+        <item>Ring</item>
+        <item>Big minute</item>
+        <item>Vertical</item>
+        <item>Date</item>
+        <item>Glass</item>
+        <item>Binary</item>
+        <item>Split color</item>
+        <item>Typewriter</item>
+        <item>Aurora</item>
+    </string-array>
+    <string-array name="bit_clock_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+    </string-array>
+</resources>

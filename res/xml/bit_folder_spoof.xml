@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid Enhancements folder: bit_folder_spoof (fingerprint/props only, no keyboxes) -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="bit_folder_spoof"
+    android:title="@string/bit_folder_spoof_title">
+
+    <PreferenceCategory
+        android:key="bit_spoof_pif"
+        android:title="@string/bit_spoof_pif_category">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="driftvane_pif"
+            android:title="@string/bit_spoof_pif_title"
+            android:summary="@string/bit_spoof_pif_summary"
+            android:defaultValue="true" />
+
+        <com.android.settings.driftvane.BitPifPreference
+            android:key="bitdroid_pif_fp"
+            android:title="@string/bit_spoof_fp_title"
+            android:dependency="driftvane_pif" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="bit_spoof_apps_cat"
+        android:title="@string/bit_spoof_apps_category">
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bitdroid_spoof_photos"
+            android:title="@string/bit_spoof_photos_title"
+            android:summary="@string/bit_spoof_photos_summary"
+            android:defaultValue="true" />
+
+        <lineageos.preference.SystemSettingSwitchPreference
+            android:key="bitdroid_spoof_snap"
+            android:title="@string/bit_spoof_snap_title"
+            android:summary="@string/bit_spoof_snap_summary"
+            android:defaultValue="false" />
+
+        <com.android.settings.driftvane.BitSpoofAppsPreference
+            android:key="bitdroid_spoof_apps"
+            android:title="@string/bit_spoof_list_title" />
+    </PreferenceCategory>
+
+    <Preference
+        android:key="bit_spoof_note"
+        android:selectable="false"
+        android:summary="@string/bit_spoof_note" />
+</PreferenceScreen>
